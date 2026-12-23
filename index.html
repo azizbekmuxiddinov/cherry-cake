@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex">
+<title>Cherry Cake Tashkent: торты на заказ</title>
+<meta name="description" content="Повторим любой торт с фото. Выберите торт, укажите дату и отправьте готовый заказ в Telegram. Доставка по всему Ташкенту.">
+<meta property="og:title" content="Cherry Cake Tashkent: торты на заказ">
+<meta property="og:description" content="Повторим любой торт с фото. Выберите торт, укажите дату и отправьте готовый заказ в Telegram.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://azizbekmuxiddinov.github.io/cherry-cake/og.jpg">
+<meta name="theme-color" content="#C4E0B8">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/r900.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/r500.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script async src="https://telegram.org/js/telegram-web-app.js"></script>
+</head>
+<body>
+<a class="skip" href="#katalog" data-t="skip">К тортам</a>
+
+<header class="top">
+  <a class="logo" href="#top" aria-label="Cherry Cake">
+    <svg viewBox="52 28 292 280" aria-hidden="true"><path d="M108 178C112 235 160 275 217 290 275 272 328 230 328 175 328 130 298 104 262 104 240 104 224 120 217 148L198 118" fill="none" stroke="#9A0F1F" stroke-width="19"/><path d="M80 190C60 110 100 45 188 44 200 100 190 150 80 190ZM188 44C200 62 212 85 219 112" fill="none" stroke="#1C8F42" stroke-width="19"/></svg>
+    <span>Cherry Cake</span>
+  </a>
+  <a class="tel" href="tel:+998977013030">+998 97 701 30 30</a>
+  <div class="lang" role="group" aria-label="Язык" data-a="langAria">
+    <button type="button" data-lang="ru">Рус</button><button type="button" data-lang="uz">O‘zb</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="hero-text">
+      <h1 data-t="h1">Повторим любой торт с фото</h1>
+      <p data-t="lead">Выберите торт с нашей полки или пришлите свой снимок. Доставляем по всему Ташкенту.</p>
+      <div class="acts">
+        <a class="btn" href="#katalog" data-t="pick">Выбрать торт</a>
+        <button class="btn line" type="button" data-own data-t="own">У меня своё фото</button>
+      </div>
+    </div>
+    <div class="lineup" id="lineup"></div>
+  </section>
+
+  <section class="cat" id="katalog" aria-labelledby="cat-h">
+    <div class="tabs-wrap"><div class="tabs" id="tabs" role="group" aria-label="Повод" data-a="tabsAria"></div></div>
+    <div class="cat-head">
+      <h2 id="cat-h"></h2>
+      <p id="cat-d"></p>
+    </div>
+    <div class="grid" id="grid"></div>
+    <div class="more-row"><button class="btn line" type="button" id="more" data-t="more">Показать ещё</button></div>
+  </section>
+
+  <section class="flowers">
+    <div class="fl-pic"><img src="img/7500.webp" alt="" id="fl-img" loading="lazy" width="760" height="643"></div>
+    <div class="fl-text">
+      <h2 data-t="flH">Правильные цветы съедобные</h2>
+      <p data-t="flP">Пионы на этом торте можно съесть. А ещё делаем розы из бельгийского шоколада.</p>
+      <button class="btn light" type="button" data-cake="7500" data-t="flB">Хочу такой торт</button>
+    </div>
+  </section>
+
+  <section class="info">
+    <h2 data-t="infH">Перед заказом</h2>
+    <dl>
+      <div><dt data-t="i1t">Цена</dt><dd data-t="i1">В канале цен нет. Напишем стоимость в ответ на вашу заявку.</dd></div>
+      <div><dt data-t="i2t">Доставка</dt><dd data-t="i2">В любую точку Ташкента. Стоимость уточняйте в чате.</dd></div>
+      <div><dt data-t="i3t">Эскиз</dt><dd data-t="i3">Повторим торт с фото или сделаем по вашему рисунку. Цвета и надпись подберём под праздник.</dd></div>
+    </dl>
+  </section>
+</main>
+
+<footer>
+  <a class="bigtel" href="tel:+998977013030">+998 97 701 30 30</a>
+  <div class="links">
+    <a href="https://t.me/Cherry_Cake_tash" data-tg target="_blank" rel="noopener" data-t="fChat">Написать @Cherry_Cake_tash</a>
+    <a href="https://t.me/cherry_cake_uzb" data-tg target="_blank" rel="noopener" data-t="fChan">Канал с новыми тортами</a>
+  </div>
+  <p class="demo" data-t="demo">Это демо-версия сайта, сделанная для Cherry Cake Tashkent. Официальным сайтом она не является. Фото взяты из канала @cherry_cake_uzb.</p>
+</footer>
+
+<dialog id="order" aria-labelledby="o-name">
+  <div class="o-stage">
+    <button type="button" class="back" id="o-close"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg><span data-t="back">Все торты</span></button>
+    <div class="board" id="board">
+      <svg class="plate" viewBox="0 0 400 134" aria-hidden="true">
+        <ellipse cx="200" cy="72" rx="197" ry="54" fill="#A87843"/>
+        <ellipse cx="200" cy="60" rx="197" ry="54" fill="#EDD7B4"/>
+        <ellipse cx="200" cy="60" rx="188" ry="50" fill="none" stroke="#DFC296" stroke-width="1.5"/>
+        <path id="rim" d="M16 60A184 46 0 0 0 384 60" fill="none"/>
+        <text class="ins sh" dy="1.8"><textPath href="#rim" startOffset="50%" text-anchor="middle"></textPath></text>
+        <text class="ins"><textPath href="#rim" startOffset="50%" text-anchor="middle"></textPath></text>
+      </svg>
+      <img id="o-img" alt="">
+      <svg id="o-ghost" class="ghost" viewBox="0 0 200 200" aria-hidden="true"><path d="M58 96V34q0-10 10-10h64q10 0 10 10v62M24 188v-80q0-12 12-12h128q12 0 12 12v80q-76 18-152 0Z" fill="rgba(255,255,255,.45)" stroke="#9A0F1F" stroke-width="3.5" stroke-dasharray="9 8" stroke-linecap="round" stroke-linejoin="round"/><path d="M78 137h12l6-9h20l6 9h10q6 0 6 6v28q0 6-6 6H78q-6 0-6-6v-28q0-6 6-6Z" fill="none" stroke="#9A0F1F" stroke-width="4" stroke-linejoin="round"/><circle cx="105" cy="156" r="10" fill="none" stroke="#9A0F1F" stroke-width="4"/></svg>
+    </div>
+  </div>
+  <form class="o-form" id="form" novalidate>
+    <h2 id="o-name" tabindex="-1"></h2>
+    <p class="o-src"><a id="o-post" data-tg target="_blank" rel="noopener" data-t="post">Этот торт в канале</a><span id="o-ownnote" data-t="ownNote">Фото прикрепите в чате следующим сообщением.</span></p>
+
+    <div class="f">
+      <label for="ins" data-t="insL">Надпись</label>
+      <input id="ins" maxlength="40" autocomplete="off" enterkeyhint="done">
+      <div class="sugg" id="sugg"></div>
+    </div>
+
+    <fieldset class="f" id="f-date">
+      <legend data-t="dateL">Когда нужен торт</legend>
+      <div class="days" id="days"></div>
+      <label class="other"><span data-t="other">Другая дата</span><input type="date" id="date"></label>
+      <p class="err" data-t="errDate">Выберите дату</p>
+    </fieldset>
+
+    <fieldset class="f" id="f-guests">
+      <legend data-t="gL">Сколько гостей</legend>
+      <div class="opts" id="guests"></div>
+      <p class="err" data-t="errG">Отметьте число гостей</p>
+    </fieldset>
+
+    <fieldset class="f" id="f-way">
+      <legend data-t="wL">Как получить</legend>
+      <div class="opts two" id="way"></div>
+      <div id="dwrap" hidden>
+        <label for="district" data-t="dL">Район доставки</label>
+        <div class="sel"><select id="district"></select></div>
+      </div>
+      <p class="err" data-t="errW">Выберите доставку или самовывоз</p>
+      <p class="err e2" data-t="errD">Выберите район</p>
+    </fieldset>
+
+    <div class="f">
+      <label for="wish" data-t="wishL">Пожелания</label>
+      <textarea id="wish" rows="3" maxlength="300"></textarea>
+    </div>
+
+    <div class="f msg">
+      <h3 data-t="msgL">Ваше сообщение</h3>
+      <pre id="msg"></pre>
+      <button type="button" class="copy" id="copy" data-t="copy">Скопировать текст</button>
+      <p class="priv" data-t="priv">Мы ничего не сохраняем: данные попадут только в это сообщение.</p>
+    </div>
+    <div class="send"><a class="btn" id="send" href="https://t.me/Cherry_Cake_tash" target="_blank" rel="noopener" data-t="send">Отправить в Telegram</a></div>
+  </form>
+</dialog>
+<div class="sr" role="status" aria-live="polite" id="live"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
